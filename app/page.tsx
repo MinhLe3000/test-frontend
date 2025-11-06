@@ -19,7 +19,7 @@ export default function Home() {
     setResponse(null)
 
     try {
-      const res = await fetch('http://localhost:5000/api/test')
+      const res = await fetch('/api/test')
       if (!res.ok) {
         throw new Error(`HTTP error! status: ${res.status}`)
       }
@@ -38,7 +38,7 @@ export default function Home() {
     setResponse(null)
 
     try {
-      const res = await fetch('http://localhost:5000/api/data', {
+      const res = await fetch('/api/data', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
